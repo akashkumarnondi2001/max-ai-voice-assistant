@@ -4,7 +4,7 @@
 
 ---
 
-### ✨ Key Features
+### ✨ Key Feature
 
 * **Dual Interaction Modes:**
   * **Desktop GUI (`max_gui.py`):** Dark-mode Tkinter chat interface supporting both typed queries (`Enter` key or `Send` button) and one-click voice input (`Speak` button).
